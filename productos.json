@@ -1,0 +1,100 @@
+{
+  "productos": [
+    {
+      "id": "cat-tree-stand-house",
+      "titulo": "Árbol rascador con casita",
+      "descripcion": "Torre de actividades con casita de descanso, plataformas, postes para rascar y base reforzada. Fabricada en aglomerado con cobertura de felpa suave. Color gris; ideal para que tu gato se estire, juegue y observe desde lo alto.",
+      "precio": 99,
+      "imagen": "https://mypetproducts.store/dropship-images/cat-supplies/cat-tree-stand-house/main-cat-tree-stand-house.jpeg",
+      "categoria": "Gatos"
+    },
+    {
+      "id": "cat-bed-gray",
+      "titulo": "Cama para gatos gris",
+      "descripcion": "Cama elevada de tela sobre una estructura de soporte. Medidas armadas: 16,9 × 16,9 × 9,5 pulgadas. Colocala sobre una superficie nivelada y revisá la estructura y la tela antes de usarla. No es una cama térmica ni se monta en ventanas.",
+      "precio": 69,
+      "imagen": "https://mypetproducts.store/dropship-images/cat-supplies/cat-bed/cat-bed-gray.jpeg",
+      "categoria": "Gatos"
+    },
+    {
+      "id": "dog-bed-with-canopy",
+      "titulo": "Cama para perros con capota",
+      "descripcion": "Cama elevada para perros con capota marrón y estructura metálica. Etiqueta de tamaño 42 pulgadas (mediano). Consultanos por las medidas armadas completas si tenés poco espacio. Ubicala en una superficie nivelada y seguí las instrucciones de armado.",
+      "precio": 119,
+      "imagen": "https://mypetproducts.store/dropship-images/dog-supplies/dog-bed-with-canopy/main-dog-bed-with-canopy.jpeg",
+      "categoria": "Perros"
+    },
+    {
+      "id": "automatic-dog-ball-launcher",
+      "titulo": "Lanzapelotas automático",
+      "descripcion": "Máquina lanzapelotas que alcanza hasta 9 metros y permite ajustar la distancia con un botón. Pensada para perros pequeños y medianos: se enchufa, se elige la distancia y se coloca una pelota pequeña. Estimula el juego y el vínculo con tu perro.",
+      "precio": 199,
+      "imagen": "https://mypetproducts.store/dropship-images/dog-supplies/automatic-dog-ball-launcher/main-automatic-dog-ball-launcher.jpeg",
+      "categoria": "Perros"
+    },
+    {
+      "id": "puppy-dog-chew-toys",
+      "titulo": "Set de juguetes mordedores para cachorros",
+      "descripcion": "Juguetes mordedores para la dentición del cachorro. Ayudan a proteger muebles, zapatos y ropa mientras tu perro juega y se ejercita. Aptos para usar en interiores y exteriores.",
+      "precio": 59,
+      "imagen": "https://mypetproducts.store/dropship-images/dog-supplies/puppy-dog-chew-toys/main-puppy-dog-chew-toys.jpeg",
+      "categoria": "Perros"
+    },
+    {
+      "id": "pet-grooming-brush-black",
+      "titulo": "Cepillo de aseo negro",
+      "descripcion": "Cepillo desenredante y dematificador para perros y gatos. Las púas de acero inoxidable con puntas redondeadas retiran pelo suelto, nudos y enredos del subpelo sin irritar la piel. Ideal para el cepillado diario.",
+      "precio": 39,
+      "imagen": "https://mypetproducts.store/dropship-images/dog-supplies/pet-grooming-brush/pet-grooming-brush-black.jpeg",
+      "categoria": "Perros"
+    },
+    {
+      "id": "slip-resistant-pet-bowls-black",
+      "titulo": "Set de comederos con alfombrilla",
+      "descripcion": "Dos tazones de acero inoxidable con alfombrilla de silicona antideslizante. Colocalos sobre una superficie nivelada y lavalos antes del primer uso. Consultanos si necesitás una capacidad específica; la comida de la imagen no está incluida.",
+      "precio": 59,
+      "imagen": "https://mypetproducts.store/dropship-images/cat-supplies/slip-resistant-pet-bowls/slip-resistant-pet-bowls-black.jpeg",
+      "categoria": "Gatos"
+    },
+    {
+      "id": "bird-life-wooden-playpen",
+      "titulo": "Parque de madera para aves",
+      "descripcion": "Parque de madera con perchas, columpio y accesorios para que tu ave juegue, se ejercite y socialice fuera de la jaula. Apto para cockatiels, conuros y otras aves pequeñas. Medidas: 11 × 2 × 16 pulgadas.",
+      "precio": 49,
+      "imagen": "https://mypetproducts.store/dropship-images/pet-bird-supplies/bird-life-wooden-playpen/main-bird-life-wooden-playpen.jpeg",
+      "categoria": "Aves"
+    },
+    {
+      "id": "bird-carrier",
+      "titulo": "Transportadora para aves",
+      "descripcion": "Transportadora con paneles de malla, ventana de visualización y percha. Medidas externas: 9,8 × 16,9 × 18,8 pulgadas; el espacio interno utilizable es menor. No la dejes al sol directo ni dentro de un vehículo estacionado.",
+      "precio": 79,
+      "imagen": "https://mypetproducts.store/dropship-images/pet-bird-supplies/bird-carrier/main-bird-carrier.jpeg",
+      "categoria": "Aves"
+    },
+    {
+      "id": "aquarium-gravel-cleaner",
+      "titulo": "Limpiador de grava para acuario",
+      "descripcion": "Kit de sifón manual para limpiar la grava del acuario. Incluye cuerpo de control, dos tubos de entrada, conector, boquilla de succión, manguera de salida de 79 pulgadas, abrazaderas, sticker de temperatura, red y manual. Vigilá el flujo y mantené la entrada lejos de los animales.",
+      "precio": 49,
+      "imagen": "https://mypetproducts.store/dropship-images/fish-aquatic-pets/aquarium-gravel-cleaner/main-aquarium-gravel-cleaner.jpeg",
+      "categoria": "Peces"
+    },
+    {
+      "id": "reptile-heat-lamp-terrarium-tank-sun-lamp",
+      "titulo": "Lámpara térmica para terrario",
+      "descripcion": "Lámpara de calor resistente a altas temperaturas para terrarios y tortugueras. Incluye dos soportes metálicos ajustables que giran 360°. Compatible con portalámparas E26/E27, lámparas cerámicas y emisores UVA/UVB. Usar bombillas de hasta 200 W.",
+      "precio": 59,
+      "imagen": "https://mypetproducts.store/dropship-images/reptiles-amphibian-supplies/reptile-heat-lamp-terrarium-tank-sun-lamp/main-reptile-heat-lamp-terrarium-tank-sun-lamp.jpeg",
+      "categoria": "Reptiles"
+    },
+    {
+      "id": "horse-grooming-kit",
+      "titulo": "Kit de aseo para caballos",
+      "descripcion": "Set de cepillos y accesorios de aseo para caballos con bolso de transporte, como se muestra en la imagen. Usá cada herramienta solo en la zona indicada y seguí sus instrucciones. El bolso es para guardar los accesorios, no para transportar agua.",
+      "precio": 89,
+      "imagen": "https://mypetproducts.store/dropship-images/horse-supplies/horse-grooming-kit/main-horse-grooming-kit.jpeg",
+      "categoria": "Caballos"
+    }
+  ]
+}
