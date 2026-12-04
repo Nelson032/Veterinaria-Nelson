@@ -350,6 +350,8 @@ function renderProductos(lista) {
       imagen.src = IMAGEN_FALLBACK;
     }, { once: true });
   });
+
+  sincronizarBotonesProductos();
 }
 
 async function cargarProductos() {
@@ -526,6 +528,29 @@ function renderCarrito() {
 function actualizarCarritoUI() {
   actualizarContador();
   renderCarrito();
+  sincronizarBotonesProductos();
+}
+
+// Refleja en las tarjetas qué productos ya están en el carrito.
+function sincronizarBotonesProductos() {
+  document.querySelectorAll('#listaProductos [data-agregar]').forEach((boton) => {
+    if (boton.disabled) return;
+
+    const id = boton.dataset.agregar;
+    const enCarrito = carrito.some((item) => item.id === id);
+    const producto = productos.find((item) => item.id === id)
+      || catalogoLocal.find((item) => item.id === id);
+    const nombre = producto ? producto.titulo : 'este producto';
+
+    boton.classList.toggle('producto__btn--agregado', enCarrito);
+    boton.textContent = enCarrito ? '✓ En el carrito' : 'Agregar al carrito';
+    boton.setAttribute(
+      'aria-label',
+      enCarrito
+        ? `${nombre} ya está en el carrito. Abrí tu carrito para cambiar la cantidad`
+        : `Agregar ${nombre} al carrito`
+    );
+  });
 }
 
 function agregarAlCarrito(id) {
@@ -539,16 +564,19 @@ function agregarAlCarrito(id) {
 
   const existente = carrito.find((item) => item.id === id);
   if (existente) {
-    existente.cantidad += 1;
-  } else {
-    carrito.push({
-      id: producto.id,
-      titulo: producto.titulo,
-      precio: Number(producto.precio) || 0,
-      imagen: producto.imagen || IMAGEN_FALLBACK,
-      cantidad: 1,
-    });
+    notificar(
+      `"${producto.titulo}" ya está en el carrito. Para agregar más unidades, abrí tu carrito y aumentá la cantidad.`
+    );
+    return;
   }
+
+  carrito.push({
+    id: producto.id,
+    titulo: producto.titulo,
+    precio: Number(producto.precio) || 0,
+    imagen: producto.imagen || IMAGEN_FALLBACK,
+    cantidad: 1,
+  });
 
   guardarCarrito();
   actualizarCarritoUI();

@@ -388,6 +388,14 @@ section {
   color: var(--texto-suave);
 }
 
+/* El producto ya está en el carrito */
+.producto__btn.producto__btn--agregado,
+.producto__btn.producto__btn--agregado:hover {
+  background: var(--azul);
+  color: #fff;
+  transform: none;
+}
+
 /* carga de productos */
 .producto--cargando { pointer-events: none; }
 .producto--cargando .producto__img,
