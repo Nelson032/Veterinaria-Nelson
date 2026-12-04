@@ -5,27 +5,87 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Vet-Nel · Veterinaria y cuidado de mascotas</title>
   <meta name="description" content="Vet-Nel: atención veterinaria completa para tus mascotas. Consultas, vacunación, cirugía, peluquería, tienda y urgencias 24h." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#10b981" />
+  <link rel="canonical" href="https://veterinaria-nelson.netlify.app/" />
 
-  <!-- Fuentes -->
+  <!-- Open Graph / Redes sociales -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:site_name" content="Vet-Nel" />
+  <meta property="og:title" content="Vet-Nel · Veterinaria y cuidado de mascotas" />
+  <meta property="og:description" content="Consultas, vacunación, cirugía, peluquería, tienda y urgencias 24h para tu mascota." />
+  <meta property="og:url" content="https://veterinaria-nelson.netlify.app/" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1623387641168-d9803ddd3f35?auto=format&fit=crop&w=1200&q=80" />
+  <meta property="og:image:alt" content="Perro recibiendo atención veterinaria" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Vet-Nel · Veterinaria y cuidado de mascotas" />
+  <meta name="twitter:description" content="Consultas, vacunación, cirugía, peluquería, tienda y urgencias 24h para tu mascota." />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1623387641168-d9803ddd3f35?auto=format&fit=crop&w=1200&q=80" />
+
+  <!-- Fuentes y conexiones -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://mypetproducts.store" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
 
-  <!-- Css -->
+  <!-- CSS: Bootstrap -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap-grid.min.css"
+    integrity="sha384-fmZzkB5FaSyz2fHsFdE3/hJZL5DoXoksqtGmj/ceh67vi7uY+MXjBITJATdQsrMM"
+    crossorigin="anonymous"
+  />
   <link rel="stylesheet" href="styles.css" />
+
+  <!-- Datos estructurados para SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VeterinaryCare",
+    "name": "Vet-Nel",
+    "description": "Veterinaria y cuidado de mascotas: consultas, vacunación, cirugía, peluquería, tienda y urgencias 24h.",
+    "url": "https://veterinaria-nelson.netlify.app/",
+    "telephone": "+54 11 5555 1234",
+    "email": "hola@Vet-Nel.com.ar",
+    "image": "https://images.unsplash.com/photo-1623387641168-d9803ddd3f35?auto=format&fit=crop&w=1200&q=80",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Siempreviva 1234",
+      "addressLocality": "Buenos Aires",
+      "addressCountry": "AR"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "09:00",
+        "closes": "20:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "09:00",
+        "closes": "14:00"
+      }
+    ]
+  }
+  </script>
 </head>
 
 <body>
 
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido principal</a>
+
   <!-- ===== Menu ===== -->
   <header>
     <div class="contenedor nav">
-      <a href="#inicio" class="logo">
-        <span class="logo__icono">🐾</span>
+      <a href="#inicio" class="logo" aria-label="Vet-Nel, volver al inicio">
+        <span class="logo__icono" aria-hidden="true">🐾</span>
         Vet-Nel
       </a>
-
-      <button class="nav__mobile" id="menuBoton" aria-label="Abrir menú" aria-expanded="false">☰</button>
 
       <nav aria-label="Navegación principal">
         <ul class="nav__lista" id="menu">
@@ -37,16 +97,39 @@
           <li><a href="#contacto" class="btn">Pedir turno</a></li>
         </ul>
       </nav>
+
+      <div class="nav__acciones">
+        <button
+          class="nav__carrito"
+          id="abrirCarrito"
+          type="button"
+          aria-label="Abrir carrito de compras, 0 productos"
+          aria-haspopup="dialog"
+          aria-controls="panelCarrito"
+        >
+          <span class="nav__carrito-icono" aria-hidden="true">🛒</span>
+          <span class="contador" id="contadorCarrito" aria-hidden="true" hidden>0</span>
+        </button>
+
+        <button
+          class="nav__mobile"
+          id="menuBoton"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="menu"
+        >☰</button>
+      </div>
     </div>
   </header>
 
-  <main>
+  <main id="contenido">
 
-    <section class="principal" id="inicio">
+    <section class="principal" id="inicio" aria-labelledby="tituloInicio">
       <div class="contenedor principal__grid">
         <div>
           <span class="principal__badge">🩺 15 años cuidando mascotas</span>
-          <h1>Tu mascota merece la <span>mejor atención</span> veterinaria</h1>
+          <h1 id="tituloInicio">Tu mascota merece la <span>mejor atención</span> veterinaria</h1>
           <p>
             En Vet-Nel combinamos experiencia, cariño y tecnología para cuidar de tu
             perro, gato o mascota exótica. Consultas, vacunas, cirugías, tienda y urgencias 24h.
@@ -75,154 +158,103 @@
             class="principal__img"
             src="https://images.unsplash.com/photo-1623387641168-d9803ddd3f35?auto=format&fit=crop&w=700&q=80"
             alt="Perro recibiendo atención veterinaria"
-            loading="lazy"
+            fetchpriority="high"
+            width="700"
+            height="467"
           />
         </div>
       </div>
     </section>
 
-    <section id="productos">
+    <section id="productos" aria-labelledby="tituloProductos">
       <div class="contenedor">
-        <h2 class="seccion__titulo">Nuestra tienda</h2>
+        <h2 class="seccion__titulo" id="tituloProductos">Nuestra tienda</h2>
         <p class="seccion__subtitulo">
-          Productos seleccionados para el cuidado diario de tu mascota, disponibles en la clínica.
+          Productos para el cuidado diario de tu mascota, con precios y stock actualizados
+          desde nuestra API de tienda.
         </p>
 
-        <div class="productos__flex">
+        <p class="productos__cotizacion" id="cotizacionProductos" role="note">
+          Precios en pesos argentinos (ARS) · Cotización oficial: $ 1.645 por USD
+        </p>
 
-          <article class="producto">
-            <img class="producto__img" src="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=600&q=80" alt="Bolsa de alimento balanceado para perro" loading="lazy" />
-            <div class="producto__cuerpo">
-              <span class="producto__etiqueta">Alimento</span>
-              <h3>Balanceado Premium</h3>
-              <p>Alimento completo y balanceado para perros adultos, rico en proteínas y omega 3.</p>
-              <div class="producto__pie">
-                <span class="producto__precio">$8.900</span>
-                <a href="#contacto" class="btn">Consultar</a>
-              </div>
-            </div>
-          </article>
+        <p class="productos__estado" id="estadoProductos" role="status" aria-live="polite">
+          Cargando productos…
+        </p>
 
-          <article class="producto">
-            <img class="producto__img" src="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&w=600&q=80" alt="Juguete con forma de hueso para perro" loading="lazy" />
-            <div class="producto__cuerpo">
-              <span class="producto__etiqueta">Juguetes</span>
-              <h3>Juguete Mordillo</h3>
-              <p>Hueso resistente de goma atóxica, ideal para mantener a tu perro entretenido y activo.</p>
-              <div class="producto__pie">
-                <span class="producto__precio">$3.200</span>
-                <a href="#contacto" class="btn">Consultar</a>
-              </div>
-            </div>
-          </article>
+        <div class="productos__flex" id="listaProductos" aria-busy="true"></div>
 
-          <article class="producto">
-            <img class="producto__img" src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&w=600&q=80" alt="Collar y correa para mascota" loading="lazy" />
-            <div class="producto__cuerpo">
-              <span class="producto__etiqueta">Accesorios</span>
-              <h3>Collar + Correa</h3>
-              <p>Set ajustable y acolchado, cómodo para el paseo diario y disponible en varios colores.</p>
-              <div class="producto__pie">
-                <span class="producto__precio">$4.750</span>
-                <a href="#contacto" class="btn">Consultar</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="producto">
-            <img class="producto__img" src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=600&q=80" alt="Snacks y premios para mascotas" loading="lazy" />
-            <div class="producto__cuerpo">
-              <span class="producto__etiqueta">Snacks</span>
-              <h3>Premios Digestivos</h3>
-              <p>Bocaditos naturales que ayudan a la digestión y son perfectos para entrenar.</p>
-              <div class="producto__pie">
-                <span class="producto__precio">$2.100</span>
-                <a href="#contacto" class="btn">Consultar</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="producto">
-            <img class="producto__img" src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=600&q=80" alt="Productos de higiene para mascotas" loading="lazy" />
-            <div class="producto__cuerpo">
-              <span class="producto__etiqueta">Higiene</span>
-              <h3>Shampoo Hipoalergénico</h3>
-              <p>Fórmula suave con avena, ideal para pieles sensibles y pelajes delicados.</p>
-              <div class="producto__pie">
-                <span class="producto__precio">$3.650</span>
-                <a href="#contacto" class="btn">Consultar</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="producto">
-            <img class="producto__img" src="https://images.unsplash.com/photo-1541599540903-216a46ca1dc0?auto=format&fit=crop&w=600&q=80" alt="Cama cómoda para mascota" loading="lazy" />
-            <div class="producto__cuerpo">
-              <span class="producto__etiqueta">Descanso</span>
-              <h3>Cama Acolchada</h3>
-              <p>Descanso cómodo y abrigado con funda lavable, en tres tamaños distintos.</p>
-              <div class="producto__pie">
-                <span class="producto__precio">$7.400</span>
-                <a href="#contacto" class="btn">Consultar</a>
-              </div>
-            </div>
-          </article>
-
-        </div>
+        <noscript>
+          <p class="productos__estado productos__estado--error">
+            Para ver los productos y usar el carrito necesitás activar JavaScript en tu navegador.
+          </p>
+        </noscript>
       </div>
     </section>
 
-    <section id="servicios">
+    <section id="servicios" aria-labelledby="tituloServicios">
       <div class="contenedor">
-        <h2 class="seccion__titulo">Nuestros servicios</h2>
+        <h2 class="seccion__titulo" id="tituloServicios">Nuestros servicios</h2>
         <p class="seccion__subtitulo">
           Todo lo que tu mascota necesita en un mismo lugar, con profesionales que la tratan como propia.
         </p>
-        <div class="servicios__grid">
+        <div class="servicios__grid row g-4">
 
-          <div class="servicio">
-            <div class="servicio__icono">🩺</div>
-            <h3>Consulta general</h3>
-            <p>Chequeos completos, diagnóstico y seguimiento personalizado de la salud de tu mascota.</p>
+          <div class="col-12 col-sm-6 col-lg-4">
+            <article class="servicio">
+              <div class="servicio__icono" aria-hidden="true">🩺</div>
+              <h3>Consulta general</h3>
+              <p>Chequeos completos, diagnóstico y seguimiento personalizado de la salud de tu mascota.</p>
+            </article>
           </div>
 
-          <div class="servicio">
-            <div class="servicio__icono">💉</div>
-            <h3>Vacunación</h3>
-            <p>Planes de vacunación al día, con calendario y recordatorios para que no se te escape ninguna.</p>
+          <div class="col-12 col-sm-6 col-lg-4">
+            <article class="servicio">
+              <div class="servicio__icono" aria-hidden="true">💉</div>
+              <h3>Vacunación</h3>
+              <p>Planes de vacunación al día, con calendario y recordatorios para que no se te escape ninguna.</p>
+            </article>
           </div>
 
-          <div class="servicio">
-            <div class="servicio__icono">🏥</div>
-            <h3>Cirugía</h3>
-            <p>Quirófano equipado para cirugías de esterilización, tejidos blandos y traumatología.</p>
+          <div class="col-12 col-sm-6 col-lg-4">
+            <article class="servicio">
+              <div class="servicio__icono" aria-hidden="true">🏥</div>
+              <h3>Cirugía</h3>
+              <p>Quirófano equipado para cirugías de esterilización, tejidos blandos y traumatología.</p>
+            </article>
           </div>
 
-          <div class="servicio">
-            <div class="servicio__icono">🦷</div>
-            <h3>Odontología</h3>
-            <p>Limpiezas dentales y tratamiento de enfermedades bucales para una sonrisa saludable.</p>
+          <div class="col-12 col-sm-6 col-lg-4">
+            <article class="servicio">
+              <div class="servicio__icono" aria-hidden="true">🦷</div>
+              <h3>Odontología</h3>
+              <p>Limpiezas dentales y tratamiento de enfermedades bucales para una sonrisa saludable.</p>
+            </article>
           </div>
 
-          <div class="servicio">
-            <div class="servicio__icono">✂️</div>
-            <h3>Peluquería</h3>
-            <p>Baño, corte y cuidado estético con productos hipoalergénicos y muy buena paciencia.</p>
+          <div class="col-12 col-sm-6 col-lg-4">
+            <article class="servicio">
+              <div class="servicio__icono" aria-hidden="true">✂️</div>
+              <h3>Peluquería</h3>
+              <p>Baño, corte y cuidado estético con productos hipoalergénicos y muy buena paciencia.</p>
+            </article>
           </div>
 
-          <div class="servicio">
-            <div class="servicio__icono">🚑</div>
-            <h3>Urgencias 24h</h3>
-            <p>Atención inmediata cualquier día y hora. Tu tranquilidad no cierra nunca.</p>
+          <div class="col-12 col-sm-6 col-lg-4">
+            <article class="servicio">
+              <div class="servicio__icono" aria-hidden="true">🚑</div>
+              <h3>Urgencias 24h</h3>
+              <p>Atención inmediata cualquier día y hora. Tu tranquilidad no cierra nunca.</p>
+            </article>
           </div>
 
         </div>
       </div>
     </section>
 
-    <section id="resenas">
+    <section id="resenas" aria-labelledby="tituloResenas">
       <div class="contenedor">
-        <h2 class="seccion__titulo">Lo que dicen nuestros clientes</h2>
+        <h2 class="seccion__titulo" id="tituloResenas">Lo que dicen nuestros clientes</h2>
         <p class="seccion__subtitulo">
           Más de 12.000 familias confían el cuidado de sus mascotas a Vet-Nel.
         </p>
@@ -230,10 +262,10 @@
         <div class="resenas__grid">
 
           <article class="resena">
-            <div class="resena__estrellas">★★★★★</div>
+            <div class="resena__estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
             <p class="resena__texto">Llevé a mi gata de urgencia a las 3 de la mañana y nos atendieron enseguida. Profesionalismo y calidez total.</p>
             <div class="resena__autor">
-              <img class="resena__avatar" src="https://i.pravatar.cc/100?img=32" alt="Foto de María López" loading="lazy" />
+              <img class="resena__avatar" src="https://i.pravatar.cc/100?img=32" alt="Foto de María López" loading="lazy" width="46" height="46" />
               <div>
                 <strong>María López</strong>
                 <span>Dueña de "Michi"</span>
@@ -242,10 +274,10 @@
           </article>
 
           <article class="resena">
-            <div class="resena__estrellas">★★★★★</div>
+            <div class="resena__estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
             <p class="resena__texto">El plan de vacunación y los recordatorios son un golazo. Nunca más se me pasó una dosis. Muy recomendable.</p>
             <div class="resena__autor">
-              <img class="resena__avatar" src="https://i.pravatar.cc/100?img=12" alt="Foto de Juan Pérez" loading="lazy" />
+              <img class="resena__avatar" src="https://i.pravatar.cc/100?img=12" alt="Foto de Juan Pérez" loading="lazy" width="46" height="46" />
               <div>
                 <strong>Juan Pérez</strong>
                 <span>Dueño de "Rocky"</span>
@@ -254,10 +286,10 @@
           </article>
 
           <article class="resena">
-            <div class="resena__estrellas">★★★★☆</div>
+            <div class="resena__estrellas" aria-label="4 de 5 estrellas">★★★★☆</div>
             <p class="resena__texto">La peluquería dejó a mi perro impecable y sin estrés. Se nota que tratan bien a los animales.</p>
             <div class="resena__autor">
-              <img class="resena__avatar" src="https://i.pravatar.cc/100?img=45" alt="Foto de Carla Gómez" loading="lazy" />
+              <img class="resena__avatar" src="https://i.pravatar.cc/100?img=45" alt="Foto de Carla Gómez" loading="lazy" width="46" height="46" />
               <div>
                 <strong>Carla Gómez</strong>
                 <span>Dueña de "Luna"</span>
@@ -269,16 +301,16 @@
       </div>
     </section>
 
-    <section id="nosotros">
+    <section id="nosotros" aria-labelledby="tituloNosotros">
       <div class="contenedor porque__grid">
         <div>
-          <h2 class="seccion__titulo" style="text-align:left;">¿Por qué elegir Vet-Nel?</h2>
+          <h2 class="seccion__titulo" id="tituloNosotros" style="text-align:left;">¿Por qué elegir Vet-Nel?</h2>
           <p class="seccion__subtitulo" style="text-align:left; margin-bottom:26px;">
             Porque sabemos que tu mascota es parte de la familia.
           </p>
 
           <div class="porque__item">
-            <div class="porque__check">✓</div>
+            <div class="porque__check" aria-hidden="true">✓</div>
             <div>
               <h3>Equipo especializado</h3>
               <p>Veterinarios con posgrado y auxiliares con años de experiencia en manejo de mascotas.</p>
@@ -286,7 +318,7 @@
           </div>
 
           <div class="porque__item">
-            <div class="porque__check">✓</div>
+            <div class="porque__check" aria-hidden="true">✓</div>
             <div>
               <h3>Equipamiento moderno</h3>
               <p>Radiografía digital, ecografía y laboratorio propio para diagnósticos rápidos y precisos.</p>
@@ -294,7 +326,7 @@
           </div>
 
           <div class="porque__item">
-            <div class="porque__check">✓</div>
+            <div class="porque__check" aria-hidden="true">✓</div>
             <div>
               <h3>Atención sin estrés</h3>
               <p>Protocolos de manejo suave que reducen el miedo y hacen la visita una buena experiencia.</p>
@@ -302,7 +334,7 @@
           </div>
 
           <div class="porque__item">
-            <div class="porque__check">✓</div>
+            <div class="porque__check" aria-hidden="true">✓</div>
             <div>
               <h3>Precios claros</h3>
               <p>Presupuestos transparentes y planes de salud para que cuidar no sea un dolor de cabeza.</p>
@@ -315,21 +347,23 @@
             src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=700&q=80"
             alt="Veterinaria revisando a un perro"
             loading="lazy"
+            width="700"
+            height="467"
           />
         </div>
       </div>
     </section>
 
-    <section id="contacto">
+    <section id="contacto" aria-labelledby="tituloContacto">
       <div class="contenedor contacto__grid">
         <div class="contacto__info">
-          <h2 class="seccion__titulo" style="text-align:left;">Contactanos</h2>
+          <h2 class="seccion__titulo" id="tituloContacto" style="text-align:left;">Contactanos</h2>
           <p class="seccion__subtitulo" style="text-align:left; margin-bottom:28px;">
             Pedí tu turno por el formulario o vení a conocernos. ¡Te esperamos!
           </p>
 
           <div class="contacto__fila">
-            <div class="contacto__icono">📍</div>
+            <div class="contacto__icono" aria-hidden="true">📍</div>
             <div>
               <strong>Dirección</strong>
               <span>Av. Siempreviva 1234, Buenos Aires</span>
@@ -337,7 +371,7 @@
           </div>
 
           <div class="contacto__fila">
-            <div class="contacto__icono">📞</div>
+            <div class="contacto__icono" aria-hidden="true">📞</div>
             <div>
               <strong>Teléfono / WhatsApp</strong>
               <span>+54 11 5555 1234</span>
@@ -345,7 +379,7 @@
           </div>
 
           <div class="contacto__fila">
-            <div class="contacto__icono">📧</div>
+            <div class="contacto__icono" aria-hidden="true">📧</div>
             <div>
               <strong>Email</strong>
               <span>hola@Vet-Nel.com.ar</span>
@@ -353,7 +387,7 @@
           </div>
 
           <div class="contacto__fila">
-            <div class="contacto__icono">🕘</div>
+            <div class="contacto__icono" aria-hidden="true">🕘</div>
             <div>
               <strong>Horarios</strong>
               <span>Lun a Vie 9–20 h · Sáb 9–14 h · Urgencias 24/7</span>
@@ -371,27 +405,63 @@
           </div>
         </div>
 
-        <form id="formContacto" action="https://formspree.io/f/mppqyogn" method="POST">
-          <label for="nombre">Nombre</label>
-          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+        <form id="formContacto" action="https://formspree.io/f/mppqyogn" method="POST" novalidate>
+          <div class="campo">
+            <label for="nombre">Nombre</label>
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              placeholder="Tu nombre"
+              autocomplete="name"
+              required
+              aria-describedby="errorNombre"
+            />
+            <span class="campo__error" id="errorNombre" aria-live="polite"></span>
+          </div>
 
-          <label for="email">Correo electrónico</label>
-          <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" required />
+          <div class="campo">
+            <label for="email">Correo electrónico</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="tucorreo@ejemplo.com"
+              autocomplete="email"
+              inputmode="email"
+              required
+              aria-describedby="errorEmail"
+            />
+            <span class="campo__error" id="errorEmail" aria-live="polite"></span>
+          </div>
 
-          <label for="mascota">Tipo de mascota</label>
-          <select id="mascota" name="mascota">
-            <option value="perro">Perro</option>
-            <option value="gato">Gato</option>
-            <option value="exotica">Mascota exótica</option>
-            <option value="otro">Otro</option>
-          </select>
+          <div class="campo">
+            <label for="mascota">Tipo de mascota</label>
+            <select id="mascota" name="mascota">
+              <option value="perro">Perro</option>
+              <option value="gato">Gato</option>
+              <option value="exotica">Mascota exótica</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
 
-          <label for="mensaje">Mensaje</label>
-          <textarea id="mensaje" name="mensaje" placeholder="Contanos un poco sobre tu consulta…" required></textarea>
+          <div class="campo">
+            <label for="mensaje">Mensaje</label>
+            <textarea
+              id="mensaje"
+              name="mensaje"
+              placeholder="Contanos un poco sobre tu consulta…"
+              required
+              aria-describedby="errorMensaje"
+            ></textarea>
+            <span class="campo__error" id="errorMensaje" aria-live="polite"></span>
+          </div>
 
           <input type="hidden" name="_subject" value="Nueva consulta desde Vet-Nel" />
+          <input type="text" name="_gotcha" value="" tabindex="-1" autocomplete="off" class="campo__oculto" aria-hidden="true" />
 
           <button type="submit" class="btn">Enviar mensaje</button>
+          <p class="form__estado" id="estadoFormulario" role="status" aria-live="polite"></p>
         </form>
       </div>
     </section>
@@ -410,6 +480,7 @@
           <ul>
             <li><a href="#inicio">Inicio</a></li>
             <li><a href="#productos">Productos</a></li>
+            <li><a href="#servicios">Servicios</a></li>
             <li><a href="#resenas">Reseñas</a></li>
             <li><a href="#contacto">Contacto</a></li>
           </ul>
@@ -417,7 +488,7 @@
         <div>
           <h4>Contacto</h4>
           <ul>
-            <li>+54 11 5555 1234</li>
+            <li>+54 11 76527014 1234</li>
             <li>hola@Vet-Nel.com.ar</li>
             <li>Av. Siempreviva 1234</li>
           </ul>
@@ -429,24 +500,53 @@
     </div>
   </footer>
 
-  <script>
-    // ===== Hamburguesa =====
-    const boton = document.getElementById('menuBoton');
-    const menu = document.getElementById('menu');
+  <!-- ===== Carrito ===== -->
+  <dialog id="panelCarrito" class="carrito" aria-labelledby="tituloCarrito">
+    <div class="carrito__cabecera">
+      <h2 id="tituloCarrito">Tu carrito</h2>
+      <button type="button" class="carrito__cerrar" id="cerrarCarrito" aria-label="Cerrar carrito">✕</button>
+    </div>
 
-    boton.addEventListener('click', () => {
-      const abierto = menu.classList.toggle('abierto');
-      boton.textContent = abierto ? '✕' : '☰';
-      boton.setAttribute('aria-expanded', String(abierto));
-    });
+    <div class="carrito__vacio" id="carritoVacio">
+      <span class="carrito__vacio-icono" aria-hidden="true">🛒</span>
+      <p>Tu carrito está vacío.</p>
+      <p class="carrito__vacio-texto">Agregá productos.</p>
+      <button type="button" class="btn" id="irATienda">Ver productos</button>
+    </div>
 
-    menu.querySelectorAll('a').forEach((enlace) => {
-      enlace.addEventListener('click', () => {
-        menu.classList.remove('abierto');
-        boton.textContent = '☰';
-        boton.setAttribute('aria-expanded', 'false');
-      });
-    });
-  </script>
+    <ul class="carrito__lista" id="listaCarrito" aria-label="Productos en el carrito" hidden></ul>
+
+    <div class="carrito__pie" id="pieCarrito" hidden>
+      <div class="carrito__total">
+        <span>Total</span>
+        <strong id="totalCarrito" aria-live="polite">$ 0</strong>
+      </div>
+      <button type="button" class="btn" id="comprarCarrito">Simular Tu compra</button>
+      <button type="button" class="btn btn--claro" id="vaciarCarrito">Vaciar carrito</button>
+    </div>
+  </dialog>
+
+  <!-- ===== Confirmación ===== -->
+  <dialog
+    id="dialogoConfirmacion"
+    class="confirmacion"
+    aria-labelledby="tituloConfirmacion"
+    aria-describedby="textoConfirmacion"
+  >
+    <div class="confirmacion__contenido">
+      <h2 id="tituloConfirmacion">Confirmar acción</h2>
+      <p id="textoConfirmacion"></p>
+      <div class="confirmacion__acciones">
+        <button type="button" class="btn btn--claro" id="cancelarConfirmacion">Cancelar</button>
+        <button type="button" class="btn" id="aceptarConfirmacion">Aceptar</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Notificaciones -->
+  <div class="notificaciones" id="notificaciones" role="status" aria-live="polite"></div>
+
+  <!-- Js -->
+  <script src="script.js" defer></script>
 </body>
 </html>
