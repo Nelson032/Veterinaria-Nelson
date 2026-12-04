@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Imagen de producto no disponible">
+  <rect width="600" height="400" fill="#f0fdfa"/>
+  <g fill="#10b981" opacity="0.85">
+    <ellipse cx="300" cy="245" rx="70" ry="58"/>
+    <ellipse cx="215" cy="185" rx="30" ry="38"/>
+    <ellipse cx="270" cy="155" rx="28" ry="36"/>
+    <ellipse cx="330" cy="155" rx="28" ry="36"/>
+    <ellipse cx="385" cy="185" rx="30" ry="38"/>
+  </g>
+  <text x="300" y="340" text-anchor="middle" font-family="Nunito, Segoe UI, sans-serif" font-size="24" font-weight="700" fill="#047857">
+    Imagen no disponible
+  </text>
+</svg>
